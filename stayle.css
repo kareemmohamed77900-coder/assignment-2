@@ -1,0 +1,62 @@
+.stayle {
+    width: 400px;
+    display: inline-block;
+    margin: 100px 200px;
+    font-size: 30px;
+
+}
+
+img {
+    display: inline-block;
+    margin: 50px 50px;
+    width: 400px;
+    border-radius: 15px;
+}
+
+.itom {
+
+    width: 400px;
+    display: inline-block;
+    margin: 100px 200px;
+    font-size: 30px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 20px 20px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.test {
+    color: black;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+}
+
+.lest {
+    display: inline-block;
+    width: 600px;
+    border-radius: 15px;
+    margin: 10px;
+}
+
+.about {
+    background-color: rgb(199, 199, 253);
+    border: solid 1px;
+    width: 30%;
+    text-align: center;
+    padding-top: 30px;
+    border-radius: 15px;
+    display: inline-block;
+    margin: 15px;
+}
+
+.tow-sec {
+    text-align: center;
+}
+
+.addres {
+    font-size: 40px;
+}
